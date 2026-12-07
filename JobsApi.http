@@ -1,0 +1,62 @@
+@url = http://localhost:5000/api/jobs
+
+### 1. Listar todos los empleos
+GET {{url}}
+
+### 2. Ver un empleo
+GET {{url}}/1
+
+### 3. Empleo que no existe (debe responder 404)
+GET {{url}}/999
+
+### 4. Listar por páginas (como la portada de React)
+GET {{url}}?_page=1&_per_page=2
+
+### 5. Crear un empleo
+POST {{url}}
+Content-Type: application/json
+
+{
+  "title": "Backend .NET Developer",
+  "type": "Remote",
+  "description": "API REST en C#",
+  "location": "Ibagué, Tolima",
+  "salary": "$80K - 90K",
+  "company": {
+    "name": "Acme Software",
+    "description": "Fábrica de software",
+    "contactEmail": "rrhh@acme.test",
+    "contactPhone": "300-000-0000"
+  }
+}
+
+### 6. Crear con datos inválidos (debe responder 400)
+POST {{url}}
+Content-Type: application/json
+
+{
+  "title": "",
+  "company": { "contactEmail": "no-es-correo" }
+}
+
+### 7. Actualizar un empleo (React envía el id como texto)
+PUT {{url}}/1
+Content-Type: application/json
+
+{
+  "id": "1",
+  "title": "Senior React Developer (editado)",
+  "type": "Full-Time",
+  "description": "Descripción actualizada",
+  "location": "Boston, MA",
+  "salary": "$90K - 100K",
+  "company": {
+    "name": "NewTek Solutions",
+    "description": "Empresa actualizada",
+    "contactEmail": "contact@teksolutions.com",
+    "contactPhone": "555-555-5555"
+  }
+}
+
+### 8. Eliminar (cambia el 4 por el id que te devolvió la petición 5)
+DELETE {{url}}/4
