@@ -26,3 +26,39 @@ C:\Users\WINDOWS\Documents\IAR\-API-Rest-.Net-10-\obj\Debug\net10.0\refint\JobsA
 C:\Users\WINDOWS\Documents\IAR\-API-Rest-.Net-10-\obj\Debug\net10.0\JobsApi.pdb
 C:\Users\WINDOWS\Documents\IAR\-API-Rest-.Net-10-\obj\Debug\net10.0\JobsApi.genruntimeconfig.cache
 C:\Users\WINDOWS\Documents\IAR\-API-Rest-.Net-10-\obj\Debug\net10.0\ref\JobsApi.dll
+C:\Users\SENA\Documents\API Rest\API-Rest\bin\Debug\net10.0\appsettings.Development.json
+C:\Users\SENA\Documents\API Rest\API-Rest\bin\Debug\net10.0\appsettings.json
+C:\Users\SENA\Documents\API Rest\API-Rest\bin\Debug\net10.0\JobsApi.staticwebassets.endpoints.json
+C:\Users\SENA\Documents\API Rest\API-Rest\bin\Debug\net10.0\JobsApi.exe
+C:\Users\SENA\Documents\API Rest\API-Rest\bin\Debug\net10.0\JobsApi.deps.json
+C:\Users\SENA\Documents\API Rest\API-Rest\bin\Debug\net10.0\JobsApi.runtimeconfig.json
+C:\Users\SENA\Documents\API Rest\API-Rest\bin\Debug\net10.0\JobsApi.dll
+C:\Users\SENA\Documents\API Rest\API-Rest\bin\Debug\net10.0\JobsApi.pdb
+C:\Users\SENA\Documents\API Rest\API-Rest\bin\Debug\net10.0\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+C:\Users\SENA\Documents\API Rest\API-Rest\bin\Debug\net10.0\Microsoft.Extensions.Logging.Abstractions.dll
+C:\Users\SENA\Documents\API Rest\API-Rest\bin\Debug\net10.0\MySqlConnector.dll
+C:\Users\SENA\Documents\API Rest\API-Rest\bin\Debug\net10.0\Npgsql.dll
+C:\Users\SENA\Documents\API Rest\API-Rest\bin\Debug\net10.0\System.Diagnostics.DiagnosticSource.dll
+C:\Users\SENA\Documents\API Rest\API-Rest\obj\Debug\net10.0\JobsApi.csproj.AssemblyReference.cache
+C:\Users\SENA\Documents\API Rest\API-Rest\obj\Debug\net10.0\rpswa.dswa.cache.json
+C:\Users\SENA\Documents\API Rest\API-Rest\obj\Debug\net10.0\JobsApi.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\SENA\Documents\API Rest\API-Rest\obj\Debug\net10.0\JobsApi.AssemblyInfoInputs.cache
+C:\Users\SENA\Documents\API Rest\API-Rest\obj\Debug\net10.0\JobsApi.AssemblyInfo.cs
+C:\Users\SENA\Documents\API Rest\API-Rest\obj\Debug\net10.0\JobsApi.csproj.CoreCompileInputs.cache
+C:\Users\SENA\Documents\API Rest\API-Rest\obj\Debug\net10.0\JobsApi.MvcApplicationPartsAssemblyInfo.cache
+C:\Users\SENA\Documents\API Rest\API-Rest\obj\Debug\net10.0\JobsApi.sourcelink.json
+C:\Users\SENA\Documents\API Rest\API-Rest\obj\Debug\net10.0\rjimswa.dswa.cache.json
+C:\Users\SENA\Documents\API Rest\API-Rest\obj\Debug\net10.0\rjsmrazor.dswa.cache.json
+C:\Users\SENA\Documents\API Rest\API-Rest\obj\Debug\net10.0\rjsmcshtml.dswa.cache.json
+C:\Users\SENA\Documents\API Rest\API-Rest\obj\Debug\net10.0\scopedcss\bundle\JobsApi.styles.css
+C:\Users\SENA\Documents\API Rest\API-Rest\obj\Debug\net10.0\staticwebassets.build.json
+C:\Users\SENA\Documents\API Rest\API-Rest\obj\Debug\net10.0\staticwebassets.build.json.cache
+C:\Users\SENA\Documents\API Rest\API-Rest\obj\Debug\net10.0\staticwebassets.development.json
+C:\Users\SENA\Documents\API Rest\API-Rest\obj\Debug\net10.0\staticwebassets.build.endpoints.json
+C:\Users\SENA\Documents\API Rest\API-Rest\obj\Debug\net10.0\swae.build.ex.cache
+C:\Users\SENA\Documents\API Rest\API-Rest\obj\Debug\net10.0\JobsApi.csproj.Up2Date
+C:\Users\SENA\Documents\API Rest\API-Rest\obj\Debug\net10.0\JobsApi.dll
+C:\Users\SENA\Documents\API Rest\API-Rest\obj\Debug\net10.0\refint\JobsApi.dll
+C:\Users\SENA\Documents\API Rest\API-Rest\obj\Debug\net10.0\JobsApi.pdb
+C:\Users\SENA\Documents\API Rest\API-Rest\obj\Debug\net10.0\JobsApi.genruntimeconfig.cache
+C:\Users\SENA\Documents\API Rest\API-Rest\obj\Debug\net10.0\ref\JobsApi.dll

@@ -264,19 +264,19 @@
     ]
   },
   "packageFolders": {
-    "C:\\Users\\WINDOWS\\.nuget\\packages\\": {}
+    "C:\\Users\\SENA\\.nuget\\packages\\": {}
   },
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "C:\\Users\\WINDOWS\\Documents\\IAR\\API Rest\\JobsApi.csproj",
+      "projectUniqueName": "C:\\Users\\SENA\\Documents\\API Rest\\API-Rest\\JobsApi.csproj",
       "projectName": "JobsApi",
-      "projectPath": "C:\\Users\\WINDOWS\\Documents\\IAR\\API Rest\\JobsApi.csproj",
-      "packagesPath": "C:\\Users\\WINDOWS\\.nuget\\packages\\",
-      "outputPath": "C:\\Users\\WINDOWS\\Documents\\IAR\\API Rest\\obj\\",
+      "projectPath": "C:\\Users\\SENA\\Documents\\API Rest\\API-Rest\\JobsApi.csproj",
+      "packagesPath": "C:\\Users\\SENA\\.nuget\\packages\\",
+      "outputPath": "C:\\Users\\SENA\\Documents\\API Rest\\API-Rest\\obj\\",
       "projectStyle": "PackageReference",
       "configFilePaths": [
-        "C:\\Users\\WINDOWS\\AppData\\Roaming\\NuGet\\NuGet.Config"
+        "C:\\Users\\SENA\\AppData\\Roaming\\NuGet\\NuGet.Config"
       ],
       "originalTargetFrameworks": [
         "net10.0"

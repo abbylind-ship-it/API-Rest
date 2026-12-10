@@ -1,14 +1,14 @@
 {
   "version": 2,
-  "dgSpecHash": "wRfDmmD3/6c=",
+  "dgSpecHash": "ppF/qIPg1/Q=",
   "success": true,
-  "projectFilePath": "C:\\Users\\WINDOWS\\Documents\\IAR\\API Rest\\JobsApi.csproj",
+  "projectFilePath": "C:\\Users\\SENA\\Documents\\API Rest\\API-Rest\\JobsApi.csproj",
   "expectedPackageFiles": [
-    "C:\\Users\\WINDOWS\\.nuget\\packages\\microsoft.extensions.dependencyinjection.abstractions\\11.0.0\\microsoft.extensions.dependencyinjection.abstractions.11.0.0.nupkg.sha512",
-    "C:\\Users\\WINDOWS\\.nuget\\packages\\microsoft.extensions.logging.abstractions\\11.0.0\\microsoft.extensions.logging.abstractions.11.0.0.nupkg.sha512",
-    "C:\\Users\\WINDOWS\\.nuget\\packages\\mysqlconnector\\3.0.0\\mysqlconnector.3.0.0.nupkg.sha512",
-    "C:\\Users\\WINDOWS\\.nuget\\packages\\npgsql\\11.0.0\\npgsql.11.0.0.nupkg.sha512",
-    "C:\\Users\\WINDOWS\\.nuget\\packages\\system.diagnostics.diagnosticsource\\11.0.0\\system.diagnostics.diagnosticsource.11.0.0.nupkg.sha512"
+    "C:\\Users\\SENA\\.nuget\\packages\\microsoft.extensions.dependencyinjection.abstractions\\11.0.0\\microsoft.extensions.dependencyinjection.abstractions.11.0.0.nupkg.sha512",
+    "C:\\Users\\SENA\\.nuget\\packages\\microsoft.extensions.logging.abstractions\\11.0.0\\microsoft.extensions.logging.abstractions.11.0.0.nupkg.sha512",
+    "C:\\Users\\SENA\\.nuget\\packages\\mysqlconnector\\3.0.0\\mysqlconnector.3.0.0.nupkg.sha512",
+    "C:\\Users\\SENA\\.nuget\\packages\\npgsql\\11.0.0\\npgsql.11.0.0.nupkg.sha512",
+    "C:\\Users\\SENA\\.nuget\\packages\\system.diagnostics.diagnosticsource\\11.0.0\\system.diagnostics.diagnosticsource.11.0.0.nupkg.sha512"
   ],
   "logs": []
 }
